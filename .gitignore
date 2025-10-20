@@ -1,0 +1,5 @@
+.DS_Store
+/allure-results
+/allure-report
+/node_modules
+#.env --> untuk kebutuhan belajar di upload ke repo. 
